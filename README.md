@@ -72,6 +72,3 @@ Open http://localhost:4200. Start the backend first.
 1. Search "Goa", pick dates, open a hotel, review total + cancellation terms, enter name/email, confirm.
 2. Copy the reference, go to **Manage booking**, look it up with the same email, cancel.
 3. See Smart Dates: Lakeview Residency (Udaipur) has only 2 rooms. Book it twice for the same dates, then open it for those dates a third time.
-
-## AI assistance disclosure
-Claude (Anthropic) was used to plan the architecture, generate the first draft of the code, tests and documentation. All code was reviewed and run by the author, who can explain every part.

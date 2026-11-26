@@ -62,5 +62,3 @@ JUnit 5 + Mockito, no database needed: price/nights, date validation, every refu
 - No rate limiting on lookup (reference is random 8 chars from a 31-char alphabet, plus email must match).
 - Flyway migrations, Testcontainers integration tests for the concurrency path, room categories, seasonal pricing, per-hotel cancellation policies.
 
-## 10. AI assistance
-Claude (Anthropic) was used for planning, a first draft of code/tests/docs and review. The author ran and verified the result and can explain every part.
