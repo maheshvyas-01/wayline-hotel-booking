@@ -1,0 +1,9 @@
+target/
+.env
+application-local.properties
+*.log
+.vscode/
+.idea/
+node_modules/
+dist/
+.angular/
